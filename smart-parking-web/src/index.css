@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-surface: #0b1326;
+  --color-brand-surface-dim: #0b1326;
+  --color-brand-surface-bright: #31394d;
+  --color-brand-surface-container-lowest: #060e20;
+  --color-brand-surface-container-low: #131b2e;
+  --color-brand-surface-container: #171f33;
+  --color-brand-surface-container-high: #222a3d;
+  --color-brand-surface-container-highest: #2d3449;
+  --color-brand-on-surface: #dae2fd;
+  --color-brand-on-surface-variant: #bac9cc;
+  --color-brand-inverse-surface: #dae2fd;
+  --color-brand-inverse-on-surface: #283044;
+  --color-brand-outline: #849396;
+  --color-brand-outline-variant: #3b494c;
+  --color-brand-primary: #c3f5ff;
+  --color-brand-on-primary: #00363d;
+  --color-brand-primary-container: #00e5ff;
+  --color-brand-on-primary-container: #00626e;
+  --color-brand-secondary: #adc7ff;
+  --color-brand-on-secondary: #002e68;
+  --color-brand-secondary-container: #4a8eff;
+  --color-brand-on-secondary-container: #00285b;
+  --color-brand-tertiary: #a8ffd2;
+  --color-brand-on-tertiary: #003824;
+  --color-brand-error: #ffb4ab;
+  --color-brand-on-error: #690005;
+  --color-brand-background: #0b1326;
+  --color-brand-on-background: #dae2fd;
+
+  --font-sans: "Inter", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer utilities {
+  .glass {
+    @apply bg-brand-surface-container/70 backdrop-blur-md border border-white/5 shadow-[0_4px_30px_rgba(0,0,0,0.1)];
+  }
+  .glass-panel {
+    @apply bg-[#121212]/70 backdrop-blur-[16px] border border-white/5 shadow-[0_20px_40px_rgba(0,0,0,0.4)];
+  }
+  .glow-primary {
+    box-shadow: 0 0 12px var(--color-brand-primary-container);
+  }
+  .text-gradient {
+    @apply bg-gradient-to-r from-[#007BFF] to-[#00E5FF] bg-clip-text text-transparent;
+  }
+}
+
+body {
+  @apply bg-brand-background text-brand-on-background font-sans;
+}
